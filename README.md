@@ -1,5 +1,9 @@
-"The creativity, camaraderie and craftsmanship is a skill we are born with, and can never lose, only when we give up on the world, before it gives up on us"
+I used to be an game developer, and I am a UX/UI designer and just a guy with too much ideas to do now, but who knows what happens there
 
-Maybe we all need some rest, while waiting for the world to heal
+I am a bit of retired/became a free-time hobbyist, so don't mind me ^^'
 
-Well, I am a I.T, programmer-for-hire, web and python one, I also do UX/UI design.
+I studied at a Federal Institute on Brazil, graduated in I.T now in 2026, but I am more favourable to design, for me technology should be accessible, and work on anywhere at any computer, even if somebody call it obsolete, but I follow the phrase "Old, but not obsolete"
+
+And yeah, I am a furry, but I don't wear fursuits, and you will never hear furry-slang from me
+
+Nice to meet you, comrade
