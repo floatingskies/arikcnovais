@@ -45,5 +45,5 @@ I'm a bit "retired" from the heavy grind and mostly operate as a **free-time hob
 <br>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=VISITORS&color=2f363d&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=floatingskies&label=VISITORS&color=2f363d&style=flat-square" alt="Profile Views" />
 </div>
