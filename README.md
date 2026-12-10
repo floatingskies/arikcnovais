@@ -71,8 +71,9 @@ drwxr-xr-x  usr  staff  [📁 HOBBY]     Game Design Experiments, 8-bit/16-bit A
 ### `$ neofetch --github`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=floatingskies&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=e2e8f0&icon_color=f97316" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=floatingskies&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" height="165" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=floatingskies&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=e2e8f0&icon_color=f97316" height="165" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=floatingskies&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" height="165" alt="Top Languages" />
+</div>
 </div>
 
 <br>
