@@ -1,21 +1,32 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,2,2&height=160&section=header&text=Old,%20but%20not%20obsolete.&fontSize=32&fontColor=e2e8f0&fontAlignY=50&desc=UX/UI%20Designer%20%E2%80%A2%20Former%20Game%20Dev%20%E2%80%A2%20Hobbyist%20Tinkerer&descAlignY=75&descSize=14" width="100%" alt="Header Banner" />
+  <!-- Retro Programmer Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=200&section=header&text=OLD,%20BUT%20NOT%20OBSOLETE.&fontSize=36&fontColor=22c55e&fontAlignY=36&desc=UX/UI%20DESIGNER%20%E2%80%A2%20FORMER%20GAME%20DEV%20%E2%80%A2%20HOBBYIST%20TINKERER&descAlignY=62&descSize=12&descColor=f97316&customColorList=00d2ff,fbbf24,22c55e,f97316,0d1117&stroke=22c55e&strokeWidth=2" width="100%" alt="OLD, BUT NOT OBSOLETE." />
+  
+  <p align="center">
+    <code>[🕹️ retro_mode: active]</code> &nbsp;
+    <code>[⚡ lightweight: true]</code> &nbsp;
+    <code>[🟢 uptime: 100%]</code> &nbsp;
+    <code>[🌐 locale: pt_BR]</code>
+  </p>
 </div>
 
 ### `$ whoami`
 
+> *"Old, but not obsolete."*
+
 Hey there, comrade! Welcome to my corner of GitHub.
 
-I'm a **UX/UI designer**, a former **game developer**, and mostly just a guy with an overflowing `TODO.md` and way too many side-project ideas for the hours in a day. I've stepped back from the heavy grind and operate mostly as a **free-time hobbyist** these days—so commits happen when inspiration strikes, zero rush.
+I'm a **UX/UI designer**, former **game developer**, and mostly just a guy with an overflowing `TODO.md` and way too many side-project ideas for the hours in a day. I've stepped back from the heavy grind and mostly operate as a **free-time hobbyist** these days—so commits happen when inspiration strikes, zero rush.
 
 ```yaml
-location: "Brazil 🇧🇷"
-education: "I.T. Graduate — Federal Institute (2024–2026)"
-main_branch: "UX/UI & Interface Design"
-legacy_support: "Former Game Dev"
-philosophy: "Old, but not obsolete."
-status: "Building for fun, zero crunch"
-side_note: "Furry — no fursuits, no slang, just here for the art & good vibes."
+# ~/.config/profile.yml
+identity:
+  role: "UX/UI & Interface Designer"
+  heritage: "Former Game Developer"
+  education: "I.T. Graduate — Federal Institute in Brazil 🇧🇷 (2024–2026)"
+  focus: "Legacy & Lightweight Software Architecture"
+  status: "Hobbyist Tinkerer • Building for the pure joy of it"
+  vibe: "Furry — strictly here for the art & vibes (no suits, no jargon)"
 ```
 
 <br>
@@ -23,40 +34,49 @@ side_note: "Furry — no fursuits, no slang, just here for the art & good vibes.
 ### `$ cat ./principles.conf`
 
 ```ini
+; ─────────────────────────────────────────────────────────────
+; CORE PRINCIPLES
+; ─────────────────────────────────────────────────────────────
+
 [01_ACCESSIBILITY]
-rule = Good design works for everyone, on any screen or setup.
+rule = "Good design works for everyone, on any screen or setup."
+color = "#22C55E" ; Light Green (Go)
 
 [02_PERFORMANCE]
-rule = Respect the hardware. Software should be lightweight, fast, and run smoothly—even on machines others call "outdated."
+rule = "Respect the hardware. Lightweight & fast. Old, but not obsolete."
+color = "#F97316" ; Retro Orange (Caution)
 
 [03_CRAFT]
-rule = Form meets function. Clean aesthetics paired with intuitive, zero-friction UX.
+rule = "Form meets function. Clean aesthetics paired with intuitive UX."
+color = "#38BDF8" ; Cyan Blue (Structure)
 
 [04_RUNTIME]
-rule = Low-stress hobby mode. Shipping code and pixels purely for the joy of making things.
+rule = "Zero pressure. Creating purely for the fun of tinkering."
+color = "#FBBF24" ; Warm Yellow (Enjoy)
 ```
 
 <br>
 
-### `$ ls -la ./stack_and_interests`
+### `$ ls -la ./stack_and_interests/`
 
-| Directory | Focus Areas |
-| :--- | :--- |
-| `📁 design/` | UI Systems, User Experience, Wireframing, Minimalist & Retro Aesthetics |
-| `📁 dev/` | Lightweight Web, Accessible Front-End, Game Logic, Performance Optimization |
-| `📁 tinkering/` | Legacy Hardware Compatibility, Open Standards, Low-Overhead Tooling |
+```text
+drwxr-xr-x  usr  staff  [📁 UI/UX]     Systems, Wireframing, Minimalist & Retro Aesthetics
+drwxr-xr-x  usr  staff  [📁 DEV]       Lightweight Web, Accessible Front-End, Game Logic
+drwxr-xr-x  usr  staff  [📁 HARDWARE]  Legacy Machine Optimization, Open Web Standards, Emulation
+drwxr-xr-x  usr  staff  [📁 HOBBY]     Game Design Experiments, 8-bit/16-bit Aesthetics, UX Audits
+```
 
 <br>
 
 ### `$ neofetch --github`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=floatingskies&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=floatingskies&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=floatingskies&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=e2e8f0&icon_color=f97316" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=floatingskies&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" height="165" alt="Top Languages" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=floatingskies&label=VISITORS&color=2f363d&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=floatingskies&label=VISITORS&color=22c55e&style=flat-square" alt="Profile Views" />
 </div>
